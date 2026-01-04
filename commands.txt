@@ -6,3 +6,14 @@ Configuration
 
 -> git config global user.email "useremail" [adding a global user email]
 
+Command for initializing git repository
+
+    -> git init
+
+Command for adding all changes to staging area
+
+    -> git add -A
+
+Command for adding staged files to local repository
+
+    -> git commit -m "Commit message"
