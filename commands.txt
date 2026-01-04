@@ -17,3 +17,7 @@ Command for adding all changes to staging area
 Command for adding staged files to local repository
 
     -> git commit -m "Commit message"
+
+Command for listing all untracked files
+
+    -> git status
