@@ -21,3 +21,17 @@ Command for adding staged files to local repository
 Command for listing all untracked files
 
     -> git status
+
+commad for list all the remote repositories currently linked to your local Git project 
+
+    -> git remote -v
+
+Command for link your local Git repository to a remote repository
+
+    -> git remote add filename(origin) file_path(HTTP FILE PATH)
+
+
+Command for upload your committed local changes from your local master branch TO
+master branch of the remote repository
+
+    -> git push origin master
